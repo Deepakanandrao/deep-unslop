@@ -1,0 +1,14 @@
+{
+  "name": "deep-unslop",
+  "description": "Skills that strip AI-sounding writing and AI-looking design from text, decks and marketing sites.",
+  "owner": {
+    "name": "Deep Anandrao"
+  },
+  "plugins": [
+    {
+      "name": "deep-unslop",
+      "source": "./",
+      "description": "Strips the AI sound from writing and the AI look from decks and marketing websites, with a pre-launch checklist for marketing sites."
+    }
+  ]
+}

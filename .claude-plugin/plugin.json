@@ -3,8 +3,10 @@
   "version": "0.1.0",
   "description": "Strips the AI sound from writing and the AI look from decks and marketing websites, with a pre-launch checklist for marketing sites.",
   "author": {
-    "name": "Deep"
+    "name": "Deep Anandrao"
   },
+  "homepage": "https://github.com/Deepakanandrao/deep-unslop",
+  "repository": "https://github.com/Deepakanandrao/deep-unslop",
   "license": "MIT",
   "keywords": ["writing", "humanizer", "unslop", "design", "landing-page", "checklist"]
 }
