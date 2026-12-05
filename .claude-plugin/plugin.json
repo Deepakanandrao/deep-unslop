@@ -1,0 +1,10 @@
+{
+  "name": "deep-unslop",
+  "version": "0.1.0",
+  "description": "Strips the AI sound from writing and the AI look from decks and marketing websites, with a pre-launch checklist for marketing sites.",
+  "author": {
+    "name": "Deep"
+  },
+  "license": "MIT",
+  "keywords": ["writing", "humanizer", "unslop", "design", "landing-page", "checklist"]
+}
