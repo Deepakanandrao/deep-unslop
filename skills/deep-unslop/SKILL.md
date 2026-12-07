@@ -67,7 +67,7 @@ Check the hard rules first, then list each of these with its location before cha
 - Type: one default sans (Inter, Roboto, Arial, system) everywhere, all-caps shouting.
 - Icons: emoji as icons, one outline icon in a rounded square on every card.
 - Layout: centered hero over a gradient blob, three equal cards, logo strip, CTA band, everything centered.
-- Spacing: uneven padding, arbitrary gaps.
+- Spacing: uneven padding, arbitrary gaps, the same gap everywhere so groups do not read as groups, a heading sitting as far from its own content as from the section above.
 - Copy: shouty headlines, superlatives, anything that breaks Part 1.
 - Imagery: stock people, abstract 3D blobs, generic dashboard mockups.
 - Motion: everything fades up on scroll.
@@ -77,7 +77,7 @@ Check the hard rules first, then list each of these with its location before cha
 Write down, from the actual product: character (three adjectives that rule other directions out), world (real objects and materials), one accent moment, and one signature detail a competitor would not have. State why the brand exists and its core metaphor. Pick the aesthetic on purpose.
 
 ### Passes, in order
-1. Spacing: one 4 or 8 scale, consistent gutters.
+1. Spacing: one 4 or 8 scale, consistent gutters. Group by proximity: the gap between groups or sections is clearly larger than the gap between items inside one group, at every level (items, then groups, then sections). Go up at least one step on the scale per level, and keep a heading closer to the content it labels than to what comes before it.
 2. Color: flat base, text, one sparing accent. Check contrast.
 3. Icons: one set, one weight, only where they carry meaning.
 4. Copy: apply Part 1. Headlines state a claim. Buttons name the action.
